@@ -1,6 +1,6 @@
 # Tim Cali – Professional Portfolio
 
-Personal portfolio for Tim Cali: product marketing, customer marketing and go-to-market for education technology.
+Professional portfolio for Tim Cali: Product Marketing Manager | Voice of the Student, Go-to-Market & Adoption | Education SaaS | 6 years on campus, 12 in edtech.
 
 ## Files
 
