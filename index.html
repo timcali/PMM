@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tim Cali | Product Marketing for Education SaaS</title>
+<meta name="description" content="Tim Cali: product marketing, customer marketing and go-to-market for education technology. 18 years in education, from campus leadership to bringing learning products to market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --ink:#12241d;
+  --soft:#4b5c55;
+  --green:#0a4a36;
+  --mint:#cff3e3;
+  --mint-light:#effaf5;
+  --accent:#3ccf86;
+  --rule:#dde9e3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6}
+img{max-width:100%}
+a{color:var(--green)}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-0.02em;font-weight:700}
+h1{font-size:clamp(40px,6vw,62px);color:var(--green)}
+h2{font-size:clamp(28px,3.6vw,40px);color:var(--green);margin-bottom:12px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 12px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:64px 0}
+.lead{font-size:18px;max-width:720px}
+.muted{color:var(--soft)}
+
+/* Header */
+header.top{border-bottom:1px solid var(--rule);background:var(--bg)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a{color:var(--soft);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--green)}
+
+/* Hero */
+.hero{padding:72px 0 48px}
+.headline{font-size:clamp(18px,2.2vw,22px);font-weight:600;color:var(--green);margin:14px 0 18px}
+.status{font-size:16px;margin-top:6px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--green);color:var(--ink);background:var(--bg)}
+.btn .arr{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;font-weight:700}
+.btn.primary{background:var(--green);color:#fff}
+.btn.primary .arr{background:var(--accent);color:var(--green)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Results band */
+.results{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stat{background:var(--mint);border-radius:20px;padding:26px 22px}
+.stat b{display:block;font-size:clamp(36px,4vw,48px);line-height:1;letter-spacing:-0.03em;color:var(--green);margin-bottom:10px}
+.stat span{display:block;font-size:15px}
+
+/* Two-column intro */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+
+/* Proof cards */
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.card{background:var(--mint);border-radius:20px;padding:26px 22px}
+.card b{display:block;font-size:clamp(40px,4.4vw,54px);line-height:1;letter-spacing:-0.03em;color:var(--green);margin-bottom:12px}
+.card p{font-size:15px;margin:0}
+.note{font-size:15px;color:var(--soft);margin-top:16px}
+
+/* Work */
+.alt{background:var(--mint-light)}
+.case{display:grid;grid-template-columns:1fr 2fr;gap:40px;background:var(--bg);border-radius:20px;padding:30px 32px;margin-top:16px}
+.case .meta{font-size:14px;color:var(--soft)}
+.case .meta b{display:block;font-size:clamp(36px,4vw,50px);line-height:1;letter-spacing:-0.03em;color:var(--green);margin:12px 0 6px}
+.case ul{margin:8px 0 0;padding-left:20px}
+.case li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--mint)}
+
+/* AI */
+.cred{border:1px solid var(--rule);border-radius:20px;padding:24px;background:var(--mint-light)}
+.cred h3{font-size:18px}
+.cred p{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.item{border-top:3px solid var(--accent);padding-top:14px}
+.item h3{font-size:18px}
+.item p{font-size:15px;margin:0}
+
+/* Approach */
+.dark{background:var(--green);color:#fff}
+.dark h2,.dark h3{color:#fff}
+.dark .muted{color:#d6efe4}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:28px}
+.steps div{border-top:3px solid var(--accent);padding-top:14px}
+.steps p{font-size:15px;margin:0;color:#e6f5ee}
+
+/* Strengths */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.tile{border:1px solid var(--rule);border-radius:20px;padding:22px}
+.tile h3{font-size:18px}
+.tile p{font-size:15px;color:var(--soft);margin:0}
+
+/* Experience */
+.xp{list-style:none;margin:20px 0 0;padding:0}
+.xp li{display:grid;grid-template-columns:130px 1fr 1.6fr;gap:20px;padding:16px 0;border-top:1px solid var(--rule)}
+.xp .when{color:var(--soft);font-size:14px;padding-top:2px}
+.xp .role b{display:block}
+.xp .role span{color:var(--soft);font-size:15px}
+.xp .what{font-size:15px}
+dl{margin:8px 0 0}
+dt{font-weight:600;margin-top:12px}
+dd{margin:2px 0 0;color:var(--soft);font-size:15px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
+.contact .line{padding:12px 0;border-top:1px solid rgba(255,255,255,.35)}
+.contact .line small{display:block;font-size:13px;color:#d6efe4}
+.contact .line a{color:#fff;font-weight:600}
+footer{padding:22px 0;font-size:13px;color:var(--soft)}
+
+/* Responsive */
+@media (max-width:960px){
+  .results,.cards4,.steps{grid-template-columns:repeat(2,1fr)}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  section{padding:48px 0}
+  .hero{padding:48px 0 32px}
+  .split,.case,.contact,.cols{grid-template-columns:1fr}
+  .case{gap:10px;padding:24px 20px}
+  .xp li{grid-template-columns:1fr;gap:4px}
+}
+@media (max-width:520px){
+  .results,.cards4,.steps,.grid3{grid-template-columns:1fr}
+  .wrap{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Tim Cali</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#proof">Customer proof</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#ai">AI at work</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <h1>Tim Cali</h1>
+    <p class="headline">Product marketing for education SaaS: voice of the customer, go-to-market and adoption</p>
+    <p class="lead">Eighteen years in education: six on campus and twelve bringing learning technology to colleges, universities, schools and employers at Cengage, Encoura, Guild and McGraw Hill. Customer interviews and case studies drive both the go-to-market campaigns and the product decisions, with success defined before launch and reported weekly to executive leadership.</p>
+    <p class="status"><strong>Open to full-time roles</strong> in product marketing, customer marketing and go-to-market for education technology. Watervliet, NY, and open to remote work and travel.</p>
+    <div class="buttons">
+      <a class="btn primary" href="Tim_Cali_Resume.pdf">Download résumé <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="#contact">Get in touch <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/tim-cali-e2e-cx">LinkedIn <span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+
+    <div class="results">
+      <div class="stat"><b>3.4M</b><span>students using AI Reader, brought to market across the higher education catalog</span></div>
+      <div class="stat"><b>55%</b><span>year-over-year growth for McGraw Hill GO after building its go-to-market</span></div>
+      <div class="stat"><b>72%</b><span>of revenue retained through a 137-institution platform migration</span></div>
+      <div class="stat"><b>5x</b><span>email engagement from a single customer story</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Customer proof -->
+<section id="proof" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>Customer proof</h2>
+        <p>The best work starts with customers: finding the story, telling it well and using it to grow adoption and keep accounts through change.</p>
+      </div>
+      <div>
+        <p>Much of the last 18 years was spent on campuses and in daily conversation with instructors and administrators. Those voices became case studies, video, events and campaigns, each measured by what it changed.</p>
+      </div>
+    </div>
+    <div class="cards4">
+      <div class="card"><b>5x</b><h3>Email engagement from one customer story</h3><p>Interviewed an early McGraw Hill GO customer, then wrote the case study and produced video clips for social, email and the web. The story showed customers valued choosing on their own, which reshaped the campaign.</p></div>
+      <div class="card"><b>1/3</b><h3>Of new activations came organically</h3><p>Customer-led content and a multichannel campaign with point-of-need support drove 55% year-over-year growth for GO.</p></div>
+      <div class="card"><b>2 to 1</b><h3>Customers chose the premium product</h3><p>Through GO's retirement, migrating accounts picked the premium product over lower-cost options, at a $72 average net price versus $54 on GO.</p></div>
+      <div class="card"><b>500</b><h3>Guests at invite-only customer events</h3><p>Co-hosted the 25th annual Computing Event at Microsoft with the Cengage team, and ran invite-only symposia of 20 to 25 instructors per course area, built around teaching rather than a sales pitch.</p></div>
+    </div>
+    <p class="note">Customer marketing tools: Salesforce, HubSpot, Marketo, Zendesk, NPS and CSAT surveys.</p>
+  </div>
+</section>
+
+<!-- Selected work -->
+<section id="work" class="alt">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lead">Six launches and transitions across higher education, K-12 and the workforce. Each followed the same sequence: identify the problem, develop the concept, pilot with specific customers, then learn and adjust.</p>
+
+    <article class="case">
+      <div class="meta">McGraw Hill &middot; 2024 to 2026<b>55%</b>year-over-year growth, then 72% of revenue retained</div>
+      <div>
+        <h3>McGraw Hill GO: growth, then a fast pivot</h3>
+        <p>GO had just launched, with no website, training documentation, blog, engagement strategy or segmentation. Defined its addressable market, segments and market presence, then built all of it.</p>
+        <ul>
+          <li>Lifted email engagement, the primary channel, 5x with a case study written and produced with an early customer.</li>
+          <li>Grew adoption 55% year over year, with one third of the next term's activations coming from new adopters who found GO on their own.</li>
+          <li>Pivoted to lead the change when McGraw Hill decided in December 2025 to retire GO because of shifting priorities: process, timeline, risk assessment and communications for 137 institutions, 800+ instructors and 50,000+ students.</li>
+          <li>Kept 72% of revenue and 84% of the largest customer segment within the year, with customers choosing the premium product over lower-cost options 2 to 1.</li>
+          <li>Aligned several hundred stakeholders across Sales, Marketing, Engineering, Finance and Strategy, and reported weekly to the executive team from Salesforce records and Tableau dashboards.</li>
+        </ul>
+        <div class="tags"><span>Go-to-market</span><span>Customer story</span><span>Retention</span><span>Change management</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">McGraw Hill &middot; 2024 to 2026<b>3.4M</b>students; 2026 Product of the Year award</div>
+      <div>
+        <h3>AI Reader</h3>
+        <p>An AI reading-comprehension tool built into McGraw Hill's eBook across the higher education catalog. Led its go-to-market, release and implementation.</p>
+        <ul>
+          <li>Set its positioning with market and competitive analysis of AI tools across courseware.</li>
+          <li>Trained 300+ staff to answer institutions' hardest questions on AI accuracy, data and safety in plain language. Those answers helped shape college AI policies.</li>
+          <li>Repurposed an existing content type as a source for the AI, turning a compliance task into content that benefits every student.</li>
+          <li>Reached 60,000+ weekly active users averaging 23.5 sessions each. Bringing AI Reader to market earned Tim a 2026 Product of the Year award.</li>
+        </ul>
+        <div class="tags"><span>AI in education</span><span>Positioning</span><span>Enablement</span><span>Measurement</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">Guild &middot; 2022 to 2024<b>1st</b>free product in Guild's history</div>
+      <div>
+        <h3>Career Accelerator</h3>
+        <p>Recruited by Guild to bring Career Accelerator to market, preparing working adults for their next career step whether or not they used the education benefit Guild managed.</p>
+        <ul>
+          <li>Launched to employer clients, with nearly all of them enabling it in 2023 and 2024 across healthcare, financial services and technology.</li>
+          <li>Set launch requirements and positioning by studying learner needs and competing alternatives.</li>
+          <li>Defined success before launch with a learning and testing plan that reads results across awareness, adoption and experience, later applied at McGraw Hill.</li>
+        </ul>
+        <div class="tags"><span>Workforce learning</span><span>Product launch</span><span>Learner research</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">Cengage &middot; 2022<b>VoC</b>voice of the customer in the roadmap</div>
+      <div>
+        <h3>Faculty Experience</h3>
+        <p>Recruited back to Cengage to launch its new Faculty Experience for US higher education.</p>
+        <ul>
+          <li>Brought the voice of the customer into the engineering roadmap and connected product data to the CRM.</li>
+          <li>Designed new segmentation and buyer personas that powered differentiated customer journey campaigns.</li>
+          <li>Moved faculty toward a self-guided, automated adoption path, and led change management for go-to-market teams.</li>
+        </ul>
+        <div class="tags"><span>Segmentation</span><span>Buyer personas</span><span>Customer journeys</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">Encoura &middot; 2021 to 2022<b>3</b>audiences served by one app</div>
+      <div>
+        <h3>Encourage</h3>
+        <p>Launched Encourage as Encoura's first product marketer: a college and career planning app that connects students with their families or champions and their guidance counselors.</p>
+        <ul>
+          <li>Shaped the launch and content through focus groups, user interviews and pilots with specific customers.</li>
+          <li>Wrote the product content with a small team of educators and counselors so each audience got clear next steps.</li>
+          <li>Led implementation and training in K-12 schools nationwide, with social as the primary launch channel.</li>
+        </ul>
+        <div class="tags"><span>K-12</span><span>College and career readiness</span><span>Content strategy</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">Cengage &middot; 2017 to 2021<b>500K</b>weekly active student users</div>
+      <div>
+        <h3>Computing and Science portfolios</h3>
+        <p>Owned go-to-market strategy for $18 to 30 million Computing and Science portfolios, with 300,000 to 500,000 weekly active student users.</p>
+        <ul>
+          <li>Competed as the market leader in Computing, a course area with 2.5 million enrollments a year, with the flagship SAM and MindTap for Office 2019/365, launched in close partnership with Microsoft.</li>
+          <li>Trained sales and customer success teams of 200 to 300 with webinars, online modules and field quick guides.</li>
+          <li>Planned and hosted, with the team, the 25th annual Computing Event for about 500 invited customers at Microsoft in Redmond.</li>
+        </ul>
+        <div class="tags"><span>Higher education</span><span>Microsoft partnership</span><span>Enablement</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- AI at work -->
+<section id="ai">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>AI at work</h2>
+        <p>AI works best paired with the tools people already use and judged by evidence, not hype. That means practical workflows that help teams work faster and communicate clearly, grounded in 18 years in education and hands-on experience marketing an AI learning tool.</p>
+        <p class="muted">Building AI tools for a team made one thing clear: adoption depends more on purpose and trust than on the tool itself.</p>
+      </div>
+      <div class="cred">
+        <h3>Certification</h3>
+        <p>MIT Sloan School of Management and CSAIL: Professional Certificate, Artificial Intelligence: Implications for Business Strategy</p>
+        <h3>Tools</h3>
+        <div class="chips"><span>Claude</span><span>Microsoft Copilot</span><span>Gemini</span><span>Power Automate</span><span>Smartsheet</span><span>Microsoft 365</span></div>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="item"><h3>Surfaced migration risk for leadership</h3><p>Designed a traffic-light prompt that turned raw sales rep notes into health signals by account group, without reading individual records.</p></div>
+      <div class="item"><h3>Made recurring work repeatable</h3><p>Built reusable prompts for executive meeting summaries, FAQ reorganization and spreadsheet health checks, plus a five-section briefing for fast catch-up.</p></div>
+      <div class="item"><h3>Made an internal AI tool useful</h3><p>Rewrote a generic image-description prompt in a company AI assistant into a role-specific prompt that gives marketers clear next steps and lead times for campaigns.</p></div>
+      <div class="item"><h3>Improved what AI draws on for every student</h3><p>Repurposed an existing content type as a source for an AI reading tool, turning a compliance task into content that benefits all learners.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section class="dark">
+  <div class="wrap">
+    <h2>How the work gets done</h2>
+    <p class="muted">Every skill started hands-on, with one student or one college, then grew into strategy that whole teams carry out.</p>
+    <div class="steps">
+      <div><h3>Listen</h3><p>Interviews, focus groups and pilots to find the central problem and who it is for.</p></div>
+      <div><h3>Define</h3><p>Requirements written with product and engineering ahead of each sprint, plus what the data and CRM need.</p></div>
+      <div><h3>Launch</h3><p>Positioning, communications and training, timed to release notes and deployment dates.</p></div>
+      <div><h3>Measure</h3><p>Success set before launch, then read back across awareness, adoption and experience.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Strengths -->
+<section id="strengths">
+  <div class="wrap">
+    <h2>Strengths</h2>
+    <p class="lead">The best fit is inside a product and go-to-market team, where a product, a platform or a change has to land with educators and institutions and several teams carry it there together.</p>
+    <div class="grid3">
+      <div class="tile"><h3>Voice of the customer and case studies</h3><p>Interviews, focus groups and pilots that shape the product, plus case studies and video that carry the customer's voice into campaigns.</p></div>
+      <div class="tile"><h3>Adoption and retention campaigns</h3><p>Multichannel campaigns with point-of-need support and usage signals.</p></div>
+      <div class="tile"><h3>Expansion and migration</h3><p>Tiered plans that moved 137 institutions to a premium product and kept 72% of revenue.</p></div>
+      <div class="tile"><h3>Lifecycle communications</h3><p>Messaging for each account tier and audience, from first evaluation through change.</p></div>
+      <div class="tile"><h3>Requirements and roadmap input</h3><p>Customer insight turned into requirements, working directly with product and engineering.</p></div>
+      <div class="tile"><h3>Segmentation</h3><p>Segments, personas and targeted sends built with Salesforce data in Marketo.</p></div>
+      <div class="tile"><h3>KPI definition and reporting</h3><p>Success measures set before launch, with Tableau dashboards and weekly executive reporting.</p></div>
+      <div class="tile"><h3>Sales and customer success enablement</h3><p>Talk tracks, FAQs, field guides, webinars and training for teams of 15 to 300.</p></div>
+      <div class="tile"><h3>Applied AI in higher education</h3><p>An AI learning tool brought to market, plus practical AI workflows that help teams work faster.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ul class="xp">
+      <li><div class="when">2024 – 2026</div><div class="role"><b>Senior Platform Marketing Manager</b><span>McGraw Hill &middot; GO and AI Reader</span></div><div class="what">Brought AI Reader to market, built GO's go-to-market after launch and led the GO-to-Connect migration across 137 institutions.</div></li>
+      <li><div class="when">2022 – 2024</div><div class="role"><b>Director of Product Marketing</b><span>Guild</span></div><div class="what">Launched Career Accelerator, Guild's first free product, enabled by nearly all employer clients.</div></li>
+      <li><div class="when">2022</div><div class="role"><b>Executive Product Marketing Manager</b><span>Cengage &middot; Faculty Experience</span></div><div class="what">Brought the voice of the customer into the engineering roadmap and designed new segmentation and buyer personas.</div></li>
+      <li><div class="when">2021 – 2022</div><div class="role"><b>Product Marketing Manager</b><span>Encoura</span></div><div class="what">First product marketer; launched Encourage in K-12 schools nationwide.</div></li>
+      <li><div class="when">2017 – 2021</div><div class="role"><b>Product Marketing Manager</b><span>Cengage</span></div><div class="what">Go-to-market for $18 to 30 million Computing and Science portfolios; trained sales and customer success teams of 200 to 300.</div></li>
+      <li><div class="when">2014 – 2017</div><div class="role"><b>Senior Learning Consultant, STEM</b><span>Cengage</span></div><div class="what">Consulted with a portfolio of colleges, including the U.S. Air Force Academy; built LMS-integrated courses, trained faculty and staff, and served as the team's CRM expert.</div></li>
+      <li><div class="when">2013 – 2014</div><div class="role"><b>Director of Student Life</b><span>Community College of Aurora</span></div><div class="what">Built co-curricular programs, events and community partnerships, and designed campaigns promoting student initiatives while supervising staff.</div></li>
+      <li><div class="when">2008 – 2013</div><div class="role"><b>Associate Dean, Student Services, and earlier roles</b><span>DeVry University</span></div><div class="what">Led orientation, events, clubs and housing across Chicago metro campuses as F-1 School Certifying Official; trained staff at 17 campuses on Title IV compliance; advised 500+ students.</div></li>
+    </ul>
+
+    <div class="split" style="margin-top:44px">
+      <div>
+        <h3>Education</h3>
+        <dl>
+          <dt>MIT Sloan School of Management and CSAIL</dt><dd>Professional Certificate, Artificial Intelligence: Implications for Business Strategy</dd>
+          <dt>Illinois State University</dt><dd>B.S., History and Urban Sociology</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Technology</h3>
+        <dl>
+          <dt>Marketing and CRM</dt><dd>Salesforce (Sales Cloud, Service Cloud), HubSpot, Marketo, Eloqua, Mailchimp, Zendesk</dd>
+          <dt>Analytics and reporting</dt><dd>Tableau, Looker, Google Analytics, Pendo, Mixpanel, WalkMe, Excel, NPS and CSAT surveys</dd>
+          <dt>Learning platforms</dt><dd>Canvas, D2L Brightspace, Blackboard, Moodle, Schoology, Google Classroom</dd>
+          <dt>Content, projects and AI</dt><dd>Camtasia, Adobe Captivate, Jira, Confluence, Smartsheet, Microsoft 365, Power Automate, Claude, Copilot, Gemini</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="dark">
+  <div class="wrap contact">
+    <div>
+      <h2>Let's talk</h2>
+      <p class="muted">Looking for a full-time role leading product marketing, customer marketing or go-to-market for an education technology organization, and open to select consulting projects. Based in Watervliet, New York, and open to remote work and travel.</p>
+      <div class="buttons">
+        <a class="btn primary" href="Tim_Cali_Resume.pdf" style="border-color:#fff">Download résumé <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+    <div>
+      <div class="line"><small>Email</small><a href="mailto:timjcali@gmail.com">timjcali@gmail.com</a></div>
+      <div class="line"><small>LinkedIn</small><a href="https://www.linkedin.com/in/tim-cali-e2e-cx">linkedin.com/in/tim-cali-e2e-cx</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Tim Cali &middot; Watervliet, NY</div>
+</footer>
+
+</body>
+</html>
